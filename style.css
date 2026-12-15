@@ -1,0 +1,30 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+#img1 {
+    height: 500px;
+    width: 500px;
+}
+
+#img2 {
+    height: 500px;
+    width: 500px;
+}
+
+#parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#btn {
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    margin-left: 700px;
+    background-color: red;
+
+}
